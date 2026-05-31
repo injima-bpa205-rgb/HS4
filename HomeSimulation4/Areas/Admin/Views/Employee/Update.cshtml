@@ -1,0 +1,28 @@
+﻿@model Employee
+@using HomeSimulation4.Models
+<div class="container mt-5"
+    <h2 class="mb-4">Update Employee</h2>
+    <form asp-action="Update" method="post">
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="Name" name="Name" required>
+        </div>
+        <div class="mb-3">
+            <label for="Surname" class="form-label">Surname</label>
+            <input type="text" class="form-control" id="Surname" name="Surname" required>
+        </div>
+        <div class="mb-3">
+            <label for="Position" class="form-label">Position</label>
+            <input type="text" class="form-control" id="Position" name="Position" required>
+        </div>
+        <div class="mb-3">
+            <label for="Description" class="form-label">Description</label>
+            <textarea class="form-control" id="Description" name="Description" rows="3"></textarea>
+        </div>
+        <div class="mb-3">
+            <label for="ImageUrl" class="form-label">Image URL</label>
+            <input type="text" class="form-control" id="ImageUrl" name="ImageUrl">
+        </div>
+        <button type="submit" class="btn btn-primary">Update</button>
+    </form>
+</div>
